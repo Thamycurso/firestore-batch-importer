@@ -1,0 +1,30 @@
+{
+  "_comment": "This is a generic content package. You can replace 'newItems' and 'newCollections' with any data you need to import in batches to Firestore. For example, 'newItems' could be products, and 'newCollections' could be product categories.",
+  "newItems": [
+    {
+      "localId": "portuguese_question_01",
+      "subject": "Língua Portuguesa",
+      "topic": "Sintaxe - Crase",
+      "source": "Instituto Consulplan",
+      "year": 2024,
+      "text": "Acerca do emprego do acento indicativo de crase no título do texto, pode-se afirmar que...",
+      "alternatives": [
+        { "letter": "A", "text": "É facultativo..." },
+        { "letter": "B", "text": "É facultativo, já que..." },
+        { "letter": "C", "text": "É obrigatório, reconhecendo-se..." },
+        { "letter": "D", "text": "É obrigatório, reconhecendo-se a exigência..." }
+      ],
+      "correctAnswer": "C"
+    }
+  ],
+  "newCollections": [
+    {
+      "id": "portuguese_exam_2024",
+      "name": "Simulado de Português (2024)",
+      "description": "Um simulado focado em questões de sintaxe do Instituto Consulplan.",
+      "itemIds": [
+        "portuguese_question_01"
+      ]
+    }
+  ]
+}
